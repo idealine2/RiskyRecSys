@@ -1,0 +1,24 @@
+[project]
+name = "mep-try-4-rs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastparquet>=2026.9.0",
+    "hyperopt>=0.3.0",
+    "jinja2>=3.1.6",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3,<3",
+    "pyarrow>=25.0.1",
+    "recbole>=1.2.1",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "tensorboard>=2.21.0",
+    "torch>=2.14.0",
+]
+
+[tool.uv]
+override-dependencies = ["ray>=2.9"]
+package = false
