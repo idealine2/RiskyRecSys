@@ -1,0 +1,6 @@
+learning_rate choice [0.01,0.005,0.001,0.0005,0.0001]
+latent_dimension choice [64,100,128,150,200,256,300,400,512]
+
+dropout_prob choice [0.2, 0.5]
+beta choice [0.1, 0.2, 0.3, 0.5]
+gamma choice [0.005]

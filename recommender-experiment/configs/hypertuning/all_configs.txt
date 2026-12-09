@@ -1,0 +1,36 @@
+All settings explored in total:
+
+ItemKNN:
+k choice [3, 5, 10 15, 20,50,100,200,250,300,400,500,1000, 1200, 1500, 2000, 2500]
+shrink choice [0.0,1.0]
+
+BPR - latent factor
+learning_rate choice [0.01,0.005,0.001,0.0005,0.0001]
+embedding_size choice [64, 96, 128]
+
+ContentBased - CB
+TBD
+
+SASRec - sequential
+-> 5*2*2*2*3 = 120 options -.- > limit 100
+learning_rate choice [0.01,0.005,0.001,0.0005,0.0001]
+attn_dropout_prob choice [0.2, 0.5]
+hidden_dropout_prob choice [0.2, 0.5]
+n_heads choice [1, 2]
+n_layers choice [1,2,3]
+
+EASE - linear item-item
+-> 6
+reg_weight choice [1.0,10.0,100.0,250.0,500.0,1000.0]
+
+Categories:
+Baselines: Pop and Random
+Memory-based: ItemKNN and AsymKNN - ItemKNN (, AsymKNN)
+Linear item–item: SLIMElastic, ADMMSLIM, EASE and NCEPLRec - EASE, (SLIM?)
+Matrix factorization: BPR, FISM, NAIS, - BPR
+Neural: NeuMF, ConvNCF, DMF, ENMF, NNCF and SimpleX - (NeuMF)
+Context-aware: DeepFM,
+Graph-based: GCMC, SpectralCF, NGCF, LightGCN, DGCF and LINE -
+Graph-based with contrastive learning: SGL and NCL - :/
+Autoencoders: CDAE, MultiDAE, MultiVAE, MacridVAE, RecVAE and RaCT - RecVAE / MultiVAE
+Diffusion: DiffRec and LDiffRec

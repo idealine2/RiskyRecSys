@@ -1,0 +1,22 @@
+# ContentBased model: frozen pre-trained item embeddings, nothing to train
+epochs: 1
+eval_step: 1
+train_neg_sample_args: ~
+
+# every available embedding; .npy row i = raw item id i+1
+cb_embeddings:
+    text: data/microlens-100k/raw/extracted_modality_features/MicroLens-100k_title_en_text_features_BgeM3.npy    # 1024-d
+    image: data/microlens-100k/raw/extracted_modality_features/MicroLens-100k_image_features_CLIPRN50.npy       # 1024-d
+    video: data/microlens-100k/raw/extracted_modality_features/MicroLens-100k_video_features_VideoMAE.npy       # 768-d
+
+cb_modalities: [text, image, video]    # which of the above to use (any non-empty subset)
+cb_fusion: mean               # concat = weighted concatenation | mean = weighted average (needs cb_svd_dim)
+#cb_weights: {text: 1.0, image: 1.0, video: 1.0}
+text_weight: 0.66
+image_weight: 1.0
+video_weight: 0.33
+cb_svd_dim: 128                 # TruncatedSVD size (fused matrix for concat, per modality for mean); 0 = off (concat only)
+
+cb_scorer: profile              # profile = cosine to mean of user's items | svm = per-user LinearSVC
+cb_svm_C: 1.0
+cb_svm_neg_ratio: 4             # sampled negatives per positive

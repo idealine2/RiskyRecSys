@@ -1,0 +1,23 @@
+Bootstrap: localimage
+From: cuda_base.sif
+
+%files
+   pyproject.toml /opt/app/pyproject.toml
+
+%post
+   apt-get update
+   apt-get install -y --no-install-recommends python3 python3-pip curl ca-certificates libglib2.0-0 libgl1
+   rm -rf /var/lib/apt/lists/*
+
+   # Install uv system-wide (the default $HOME/.local/bin would be /root, unusable at runtime)
+   curl -LsSf https://astral.sh/uv/install.sh | env UV_INSTALL_DIR=/usr/local/bin UV_NO_MODIFY_PATH=1 sh
+
+   # Build the project environment inside the image
+   cd /opt/app
+   export UV_PROJECT_ENVIRONMENT=/opt/venv
+   uv sync --frozen --no-install-project
+
+%environment
+   export PATH=/opt/venv/bin:/usr/local/bin:$PATH
+   export UV_PROJECT_ENVIRONMENT=/opt/venv
+   export UV_CACHE_DIR=${UV_CACHE_DIR:-/tmp/uv-cache}

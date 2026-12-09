@@ -1,0 +1,14 @@
+epochs: 80
+train_batch_size: 2048
+eval_batch_size: 4096
+learner: adam # ['adam', 'sgd', 'adagrad', 'rmsprop', 'sparse_adam']
+learning_rate: 0.001
+stopping_step: 5 # early stopping patience
+show_progress: false
+
+embedding_size: 64
+hidden_size: 128
+num_layers: 1
+dropout_prob: 0.3
+loss_type: 'CE'
+#train_neg_sample_args: ~

@@ -1,0 +1,6 @@
+# RecVAE schedule: each epoch = 3 encoder passes + 1 decoder pass over all interactions,
+# so far fewer epochs are needed than for the other models (training.yaml: 80 epochs, batch 2048)
+epochs: 20
+stopping_step: 3      # counted in evaluations, i.e. 3 * eval_step epochs
+eval_step: 2          # validate every 2 epochs
+train_batch_size: 4096

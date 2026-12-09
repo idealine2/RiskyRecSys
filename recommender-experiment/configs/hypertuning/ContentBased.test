@@ -1,0 +1,6 @@
+cb_modalities choice ['text', 'image', 'video', 'text+image', 'text+video', 'image+video', 'text+image+video']
+cb_fusion choice ['concat', 'mean']
+text_weight choice [0.33, 0.5, 0.66, 1.0]
+image_weight choice [0.33, 0.5, 0.66, 1.0]
+video_weight choice [0.33, 0.5, 0.66, 1.0]
+cb_svd_dim choice [64, 128]

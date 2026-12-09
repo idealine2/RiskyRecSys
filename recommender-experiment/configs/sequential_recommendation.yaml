@@ -1,0 +1,6 @@
+benchmark_filename: [train_seq, valid_seq, test_seq]
+MAX_ITEM_LIST_LENGTH: 50
+
+load_col:
+    inter: [user, item_id, item_id_list, timestamp]
+    item: [item_id, likes, views]
