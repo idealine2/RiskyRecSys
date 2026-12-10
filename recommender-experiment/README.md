@@ -1,7 +1,5 @@
 # RS experiments
 
-## Structure
-
 ## Installation
 
 ```bash
@@ -36,3 +34,5 @@ These instructions are for training the RS models
    ```bash
    python case_study.py [model]
    ```
+
+`analysis.ipynb` contains the code for analysis of results.
