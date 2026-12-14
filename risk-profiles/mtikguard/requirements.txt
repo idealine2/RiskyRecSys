@@ -1,0 +1,7 @@
+torch
+transformers
+safetensors
+opencv-python
+numpy
+pandas
+tqdm

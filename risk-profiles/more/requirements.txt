@@ -1,0 +1,10 @@
+torch
+torchvision        # prepare/segment_front_back.py only
+transformers
+einops
+numpy
+pandas
+scipy              # prepare/build_retrieval.py only
+scikit-learn
+pillow
+tqdm

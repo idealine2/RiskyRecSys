@@ -1,0 +1,26 @@
+[project]
+name = "ocr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12.3"
+dependencies = [
+    "paddlepaddle-gpu",
+    "paddleocr>=3.7.0",
+    "pandas>=3.0.6",
+    "torch>=2.14.1",
+]
+
+[project.scripts]
+ocr = "ocr:main"
+
+[[tool.uv.index]]
+name = "paddle"
+url = "https://www.paddlepaddle.org.cn/packages/stable/cu129/"
+explicit = true
+
+[tool.uv.sources]
+paddlepaddle-gpu = { index = "paddle" }
+
+[tool.uv]
+package = false

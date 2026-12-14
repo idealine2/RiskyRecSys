@@ -219,6 +219,16 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
+.idea
 recommender-experiment/log*
 recommender-experiment/checkpoints
+# MTikGuard weights and cached frames
+risk-profiles/mtikguard/checkpoints/
+risk-profiles/mtikguard/frame_cache/
+
+# MoRE derived data and training runs
+risk-profiles/more/data/
+risk-profiles/more/runs/
+
+# MF-SVFND training runs
+risk-profiles/mfsvfnd/runs/

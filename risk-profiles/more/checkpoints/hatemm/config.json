@@ -1,0 +1,10 @@
+{
+  "fea_dim": 128,
+  "num_head": 8,
+  "dropout": 0.2,
+  "alpha": 0.8,
+  "delta": 0.25,
+  "num_pos": 30,
+  "num_neg": 90,
+  "text_encoder": "google-bert/bert-base-multilingual-cased"
+}

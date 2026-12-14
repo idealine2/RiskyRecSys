@@ -57,7 +57,6 @@ After implementing edits, we follow the instructions given by the original autho
 #### Running prediction
 
 We provide three scripts that work with the MicroLens-100k dataset.
-TODO
 
 ### Running on cluster
 

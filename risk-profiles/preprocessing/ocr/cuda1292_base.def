@@ -1,0 +1,5 @@
+Bootstrap: docker
+From: nvidia/cuda:12.9.2-cudnn-runtime-ubuntu24.04
+
+
+

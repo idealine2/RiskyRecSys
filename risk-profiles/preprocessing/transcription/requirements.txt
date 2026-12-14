@@ -1,0 +1,18 @@
+# PyTorch CUDA 12.4 wheels
+--index-url https://download.pytorch.org/whl/cu124
+
+# General Python packages
+--extra-index-url https://pypi.org/simple
+
+# PyTorch Geometric compiled extension wheels
+# --find-links https://data.pyg.org/whl/torch-2.14.0+cu124.html
+--find-links https://data.pyg.org/whl/torch-2.6.0+cu124.html
+
+# ============================================================
+# PyTorch - CUDA 12.4
+# ============================================================
+torch==2.6.0+cu124
+ctranslate2>=4.5
+faster-whisper>=1.1
+
+
