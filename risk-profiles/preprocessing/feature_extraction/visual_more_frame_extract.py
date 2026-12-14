@@ -133,6 +133,6 @@ if __name__ == "__main__":
         model,
         processor,
         args.batch_size,
-        "cuda" if torch.cuda.is_available() else "cpu" # TODO - select device
+        "cuda" if torch.cuda.is_available() else "cpu"
     )
     print(f"Total running time: {end - start} seconds")
